@@ -1,0 +1,594 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- font awesome -->
+    <link
+      rel="stylesheet"
+      href="https://site-assets.fontawesome.com/releases/v7.0.1/css/all.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://site-assets.fontawesome.com/releases/v7.0.1/css/sharp-thin.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://site-assets.fontawesome.com/releases/v7.0.1/css/sharp-solid.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://site-assets.fontawesome.com/releases/v7.0.1/css/sharp-regular.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://site-assets.fontawesome.com/releases/v7.0.1/css/sharp-light.css"
+    />
+    <!-- font awesome -->
+
+    <link rel="stylesheet" href="src/style.css" />
+    <title>IDN Shop</title>
+  </head>
+  <body class="">
+
+
+    <!-- header -->
+    <header class="shadow-sm py-4 bg-white">
+      <div class="container flex items-center justify-between">
+        <!-- logo -->
+        <a href="index.html">
+          <img src="public/images/logo.svg" alt="" />
+        </a>
+
+        <!-- search bar -->
+        <div class="w-full flex max-w-xl relative">
+          <span class="absolute left-4 top-3 text-lg text-gray-400">
+            <i class="fa-solid fa-magnifying-glass"></i>
+          </span>
+          <input
+            type="text"
+            class="w-full border border-primary border-r-0 pl-12 py-3 pr-3 rounded-l-md focus:outline-none"
+            placeholder="Search product"
+          />
+          <button
+            class="bg-primary border border-primary text-white rounded-r-md px-8 hover:bg-white hover:text-primary transition"
+          >
+            Search
+          </button>
+        </div>
+
+        <!-- icons -->
+        <div class="flex items-center space-x-4">
+          <a
+            href="Wishlist.html"
+            class="text-center text-gray-700 hover:text-primary transition relative"
+          >
+            <div class="text-2xl">
+              <i class="fa-regular fa-heart"></i>
+            </div>
+            <div class="text-xs leading-3">wishlist</div>
+            <span
+              class="absolute bg-primary rounded-full text-white flex items-center justify-center w-5 h-5 right-0 -top-1"
+              >8</span
+            >
+          </a>
+          <a
+            href="Checkout.html"
+            class="text-center text-gray-700 hover:text-primary transition relative"
+          >
+            <div class="text-2xl">
+              <i class="fa-solid fa-cart-shopping"></i>
+            </div>
+            <div class="text-xs leading-3">Cart</div>
+            <span
+              class="absolute bg-primary rounded-full text-white flex items-center justify-center w-5 h-5 -right-2 -top-1"
+              >7</span
+            >
+          </a>
+          <a href="account.html" class="text-center hover:text-primary transition relative">
+            <div class="text-2xl">
+              <i class="fa-regular fa-user"></i>
+            </div>
+            <div class="text-xs leading-3">Account</div>
+          </a>
+        </div>
+      </div>
+    </header>
+    <!-- header end -->
+
+    <!-- nav bar -->
+    <nav class="bg-gray-800">
+      <div class="container flex">
+        <!-- all categories -->
+        <div
+          class="bg-primary text-white px-8 py-4 cursor-pointer relative group"
+        >
+          <span class="text-white mr-2"><i class="fa-solid fa-bars"></i></span>
+          <span class="capitalize">All Categories</span>
+
+         
+          <!-- dropdown -->
+          <div class="bg-white py-3 absolute w-full top-full left-0 shadow divide-y divide-gray-200  opacity-0 group-hover:opacity-100 invisible group-hover:visible transition">
+            <!-- single category -->
+            <a href="shop.html " class="flex items-center px-4 py-2 hover:bg-gray-100">
+              <img class="w-5 h-5" src="public/images/icons/bed.svg" alt="" />
+              <span class="capitalize ml-6 text-gray-700 text-sm">bedroom</span>
+            </a>
+            <!-- single category -->
+            <a href="shop.html" class="flex items-center px-4 py-2 hover:bg-gray-100">
+              <img class="w-5 h-5" src="public/images/icons/sofa.svg" alt="" />
+              <span class="capitalize ml-6 text-gray-700 text-sm">sofa</span>
+            </a>
+            <!-- single category -->
+            <a href="shop.html" class="flex items-center px-4 py-2 hover:bg-gray-100">
+              <img class="w-5 h-5" src="public/images/icons/office.svg" alt="" />
+              <span class="capitalize ml-6 text-gray-700 text-sm">office</span>
+            </a>
+            <!-- single category -->
+            <a href="shop.html" class="flex items-center px-4 py-2 hover:bg-gray-100">
+              <img class="w-5 h-5" src="public/images/icons/outdoor-cafe.svg" alt="" />
+              <span class="capitalize ml-6 text-gray-700 text-sm">outdoor </span>
+            </a>
+            <!-- single category -->
+            <a href="shop.html" class="flex items-center px-4 py-2 hover:bg-gray-100">
+              <img class="w-5 h-5" src="public/images/icons/bed-2.svg" alt="" />
+              <span class="capitalize ml-6 text-gray-700 text-sm">mattress</span>
+            </a>
+            <!-- single category -->
+            <a href="shop.html" class="flex items-center px-4 py-2 hover:bg-gray-100">
+              <img class="w-5 h-5" src="public/images/icons/restaurant.svg" alt="" />
+              <span class="capitalize ml-6 text-gray-700 text-sm">dining</span>
+            </a>
+            <!-- single category -->
+            <a href="shop.html" class="flex items-center px-4 py-2 hover:bg-gray-100">
+              <img class="w-5 h-5" src="public/images/icons/phone.svg" alt="" />
+              <span class="capitalize ml-6 text-gray-700 text-sm">phone</span>
+            </a>
+          </div>
+          <!-- dropdown end -->
+        </div>
+        <!-- all categories end -->
+
+        <!-- nav links -->
+        <div class="flex justify-between grow pl-12">
+          <div class="pl-12 flex items-center space-x-6">
+            <a
+              href="index.html"
+              class="text-gray-300 hover:text-white transition"
+              >Home</a
+            >
+            <a
+              href="shop.html"
+              class="text-gray-300 hover:text-white transition"
+              >Shop</a
+            >
+            <a
+              href="about.html"
+              class="text-gray-300 hover:text-white transition"
+              >About</a
+            >
+            <a
+              href="contact.html"
+              class="text-gray-300 hover:text-white transition"
+              >Contact</a
+            >
+          </div>
+
+          <div class="space-x-6 flex items-center">
+            <a href="" class="text-gray-300 hover:text-white transition"
+              >Register</a
+            >
+            <a href="login.html" class="text-gray-300 hover:text-white transition"
+              >Login</a
+            >
+          </div>
+        </div>
+        <!-- nav links end -->
+      </div>
+    </nav>
+    <!-- nav bar end -->
+
+    <!-- breadcumb -->
+    <div class="container flex py-4 items-center gap-3">
+      <a href="" class="text-primary">
+        <i class="fa-solid fa-house"></i>
+      </a>
+      <span class="text-gray-400 text-sm">
+        <i class="fa-solid fa-chevron-right"></i>
+      </span>
+      <p class="font-medium text-gray-600 capitalize">Wishlist</p>
+    </div>
+    <!-- breadcumb end -->
+
+    <!-- wishlist wrapper -->
+    <div class="container grid grid-cols-12 pt-4 pb-16 gap-6">
+      <!-- sidebar -->
+      <div class="col-span-3">
+        <!-- photo profile -->
+        <div class="px-4 py-3 shadow flex items-center gap-4">
+          <div class="shrink-0">
+            <img
+              src="public/images/itu lah.jpeg"
+              class="w-14 h-14 p-1 rounded-full object-cover"
+              alt=""
+            />
+          </div>
+          <div class="grow">
+            <p class="text-gray-600">Hola</p>
+            <h4 class="text-gray-800 font-medium">Fardhan Haidar</h4>
+          </div>
+        </div>
+        <!-- photo profile -->
+
+        <!-- sidebar links -->
+        <div
+          class="mt-6 bg-white shadow rounded p-4 text-gray-600 divide-y divide-gray-200"
+        >
+          <!-- single link -->
+          <div class="pl-8 pb-3 space-y-1">
+            <a
+              href=""
+              class="relative block font-semibold hover:text-primary capitalize"
+            >
+              <span class="absolute -left-8 top-0 text-base">
+                <i class="fa-regular fa-address-card"></i>
+              </span>
+              Manage Account
+            </a>
+            <a
+              href="account.html"
+              class="relative block capitalize hover:text-primary transition"
+            >
+              Profile Info
+            </a>
+            <a
+              href="account.html"
+              class="relative block capitalize hover:text-primary transition"
+            >
+              Manage address
+            </a>
+            <a
+              href="account.html"
+              class="relative block capitalize hover:text-primary transition"
+            >
+              change password
+            </a>
+          </div>
+          <!-- single link end -->
+
+          <!-- single link -->
+          <div class="pl-8 py-3 space-y-1">
+            <a href="" class="relative block font-semibold capitalize">
+              <span class="absolute -left-8 top-0 text-base">
+                <i class="fa-solid fa-bag-shopping"></i>
+              </span>
+              my order history
+            </a>
+            <a
+              href=""
+              class="relative block capitalize hover:text-primary transition"
+            >
+              my return
+            </a>
+            <a
+              href=""
+              class="relative block capitalize hover:text-primary transition"
+            >
+              my cencellations
+            </a>
+            <a
+              href=""
+              class="relative block capitalize hover:text-primary transition"
+            >
+              my reviews
+            </a>
+          </div>
+          <!-- single link end -->
+
+          <!-- single link -->
+          <div class="pl-8 py-3 space-y-1">
+            <a href="" class="relative block font-semibold capitalize">
+              <span class="absolute -left-8 top-0 text-base">
+                <i class="fa-solid fa-credit-card"></i>
+              </span>
+              Payment Methods
+            </a>
+            <a
+              href=""
+              class="relative block capitalize hover:text-primary transition"
+            >
+              Voucher
+            </a>
+          </div>
+          <!-- single link end -->
+
+          <!-- single link -->
+          <div class="pl-8 py-3 space-y-1 text-primary">
+            <a href="" class="relative block font-semibold capitalize">
+              <span class="absolute -left-8 top-0 text-base">
+                <i class="fa-solid fa-heart"></i>
+              </span>
+              wishlist
+            </a>
+          </div>
+          <!-- single link end -->
+
+          <!-- single link -->
+          <div class="pl-8 py-3 space-y-1">
+            <a href="" class="relative block font-semibold capitalize">
+              <span class="absolute -left-8 top-0 text-base">
+                <i class="fa-solid fa-arrow-right-from-bracket"></i>
+              </span>
+              logout
+            </a>
+          </div>
+          <!-- single link end -->
+        </div>
+        <!-- sidebar links end -->
+      </div>
+      <!-- sidebar end -->
+
+      <!-- wishlist -->
+      <div class="col-span-9 space-y-4">
+        <!-- single wishlist -->
+        <div
+          class="flex items-center justify-between border border-gray-200 p-4 gap-6 rounded"
+        >
+          <!-- wishlist img -->
+          <div class="w-28">
+            <img
+              class="w-full"
+              src="public/images/products/product4.jpg"
+              alt=""
+            />
+          </div>
+          <!-- wishlist img end -->
+
+          <!-- wishlist content -->
+          <div class="w-1/3">
+            <h2 class="uppercase text-gray-800 text-xl font-medium">
+              kasur w king size
+            </h2>
+            <p class="text-gray-500 text-sm">
+              Avaibility : <span class="text-green-600">In Stock</span>
+            </p>
+          </div>
+          <!-- wishlist content end -->
+
+          <!-- wishlist price -->
+          <div class="text-primary text-lg font-semibold">Rp 256.000,00</div>
+          <a
+            class="bg-primary text-white px-4 py-2 rounded font-medium border border-primary hover:bg-transparent hover:text-primary transition"
+            href="Checkout.html"
+            >Add to Cart</a
+          >
+          <div class="text-gray-600 hover:text-primary cursor-pointer">
+            <i class="fa-solid fa-trash"></i>
+          </div>
+        </div>
+        <!-- single wishlist end -->
+
+        <!-- single wishlist -->
+        <div
+          class="flex items-center justify-between border border-gray-200 p-4 gap-6 rounded"
+        >
+          <!-- wishlist img -->
+          <div class="w-28">
+            <img
+              class="w-full"
+              src="public/images/products/product9.jpg"
+              alt=""
+            />
+          </div>
+          <!-- wishlist img end -->
+
+          <!-- wishlist content -->
+          <div class="w-1/3">
+            <h2 class="uppercase text-gray-800 text-xl font-medium">
+              Sofa king
+            </h2>
+            <p class="text-gray-500 text-sm">
+              Avaibility : <span class="text-red-600">out of stock</span>
+            </p>
+          </div>
+          <!-- wishlist content end -->
+
+          <!-- wishlist price -->
+          <div class="text-primary text-lg font-semibold">Rp 200.000,00</div>
+          <a
+            class="bg-red-400 text-white px-4 py-2 rounded font-medium border border-primary cursor-not-allowed"
+            href=""
+            >Add to Cart</a
+          >
+          <div class="text-gray-600 hover:text-primary">
+            <i class="fa-solid fa-trash"></i>
+          </div>
+        </div>
+        <!-- single wishlist end -->
+
+        <!-- single wishlist -->
+        <div
+          class="flex items-center justify-between border border-gray-200 p-4 gap-6 rounded"
+        >
+          <!-- wishlist img -->
+          <div class="w-28">
+            <img
+              class="w-full"
+              src="public/images/products/product5.jpg"
+              alt=""
+            />
+          </div>
+          <!-- wishlist img end -->
+
+          <!-- wishlist content -->
+          <div class="w-1/3">
+            <h2 class="uppercase text-gray-800 text-xl font-medium">
+              chairs and dining table
+            </h2>
+            <p class="text-gray-500 text-sm">
+              Avaibility : <span class="text-green-600">In Stock</span>
+            </p>
+          </div>
+          <!-- wishlist content end -->
+
+          <!-- wishlist price -->
+          <div class="text-primary text-lg font-semibold">Rp 900.000,00</div>
+          <a
+            class="bg-primary text-white px-4 py-2 rounded font-medium border border-primary hover:bg-transparent hover:text-primary transition"
+            href="Checkout.html"
+            >Add to Cart</a
+          >
+          <div class="text-gray-600 hover:text-primary cursor-pointer">
+            <i class="fa-solid fa-trash"></i>
+          </div>
+        </div>
+        <!-- single wishlist end -->
+        <!-- single wishlist -->
+        <div
+          class="flex items-center justify-between border border-gray-200 p-4 gap-6 rounded"
+        >
+          <!-- wishlist img -->
+          <div class="w-28">
+            <img
+              class="w-full"
+              src="public/images/products/product8.jpg"
+              alt=""
+            />
+          </div>
+          <!-- wishlist img end -->
+
+          <!-- wishlist content -->
+          <div class="w-1/3">
+            <h2 class="uppercase text-gray-800 text-xl font-medium">
+              chill chairs
+            </h2>
+            <p class="text-gray-500 text-sm">
+              Avaibility : <span class="text-green-600">In Stock</span>
+            </p>
+          </div>
+          <!-- wishlist content end -->
+
+          <!-- wishlist price -->
+          <div class="text-primary text-lg font-semibold">Rp 200.000,00</div>
+          <a
+            class="bg-primary text-white px-4 py-2 rounded font-medium border border-primary hover:bg-transparent hover:text-primary transition"
+            href="Checkout.html"
+            >Add to Cart</a
+          >
+          <div class="text-gray-600 hover:text-primary cursor-pointer">
+            <i class="fa-solid fa-trash"></i>
+          </div>
+        </div>
+        <!-- single wishlist end -->
+      </div>
+      <!-- wishlist end -->
+    </div>
+    <!-- wishlist wrapper end -->
+
+    <!-- footer -->
+    <footer class="pt-16 pb-12 bg-white border-t border-gray-100">
+      <div class="container grid grid-cols-3 gap-8">
+        <!-- footer content -->
+        <div class="h-20 col-span-1 space-y-6">
+          <img class="w-30" src="public/images/logo.svg" alt="" />
+          <p class="text-gray-500">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Placeat,
+            eveniet.
+          </p>
+          <div class="flex space-x-4 text-gray-400">
+            <a href="" class="hover:text-gray-500"
+              ><i class="fa-brands fa-facebook"></i
+            ></a>
+            <a href="" class="hover:text-gray-500"
+              ><i class="fa-brands fa-x-twitter"></i
+            ></a>
+            <a href="" class="hover:text-gray-500"
+              ><i class="fa-brands fa-instagram"></i
+            ></a>
+            <a href="" class="hover:text-gray-500"
+              ><i class="fa-brands fa-linkedin"></i
+            ></a>
+          </div>
+        </div>
+        <!-- footer content end -->
+
+        <!-- footer link -->
+        <div class="col-span-2 grid grid-cols-2">
+          <div class="grid grid-cols-2 gap-8">
+            <div>
+              <h3
+                class="text-sm font-semibold uppercase text-gray-400 tracking-wider"
+              >
+                Solutions
+              </h3>
+              <div class="text-base text-gray-400 mt-4 space-y-4">
+                <a class="hover:text-gray-500 block" href="">Marketing</a>
+                <a class="hover:text-gray-500 block" href="">Analystic</a>
+                <a class="hover:text-gray-500 block" href="">Commerce</a>
+                <a class="hover:text-gray-500 block" href="">Insight</a>
+              </div>
+            </div>
+
+            <div>
+              <h3
+                class="text-sm font-semibold uppercase text-gray-400 tracking-wider"
+              >
+                Support
+              </h3>
+              <div class="text-base text-gray-400 mt-4 space-y-4">
+                <a class="hover:text-gray-500 block" href="">Documentation</a>
+                <a class="hover:text-gray-500 block" href="">Guides</a>
+                <a class="hover:text-gray-500 block" href="">Pricing</a>
+                <a class="hover:text-gray-500 block" href="">API Status</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-2 gap-8">
+            <div>
+              <h3
+                class="text-sm font-semibold uppercase text-gray-400 tracking-wider"
+              >
+                Company
+              </h3>
+              <div class="text-base text-gray-400 mt-4 space-y-4">
+                <a class="hover:text-gray-500 block" href="">About</a>
+                <a class="hover:text-gray-500 block" href="">Blog</a>
+                <a class="hover:text-gray-500 block" href="">Jobs</a>
+                <a class="hover:text-gray-500 block" href="">Press</a>
+              </div>
+            </div>
+
+            <div>
+              <h3
+                class="text-sm font-semibold uppercase text-gray-400 tracking-wider"
+              >
+                Legal
+              </h3>
+              <div class="text-base text-gray-400 mt-4 space-y-4">
+                <a class="hover:text-gray-500 block" href="">Claim</a>
+                <a class="hover:text-gray-500 block" href="">Privacy</a>
+                <a class="hover:text-gray-500 block" href="">Policy</a>
+                <a class="hover:text-gray-500 block" href="">Terms</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- footer link end -->
+      </div>
+    </footer>
+    <!-- footer end -->
+
+    <!-- copyright -->
+    <div class="bg-gray-800 py-4">
+      <div class="container flex justify-between items-center">
+        <p class="text-white">
+          copyright &copy; 2026 All Rights Reserved | IDN CART
+        </p>
+        <img class="h-5" src="public/images/methods.png" alt="" />
+      </div>
+    </div>
+    <!-- copyright end -->
+  </body>
+</html>

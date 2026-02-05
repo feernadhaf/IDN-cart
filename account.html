@@ -1,0 +1,526 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>IDN Shop</title>
+    <link rel="stylesheet" href="src/style.css" />
+
+    <!-- font awesome -->
+    <link
+      rel="stylesheet"
+      href="https://site-assets.fontawesome.com/releases/v7.0.1/css/all.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://site-assets.fontawesome.com/releases/v7.0.1/css/sharp-thin.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://site-assets.fontawesome.com/releases/v7.0.1/css/sharp-solid.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://site-assets.fontawesome.com/releases/v7.0.1/css/sharp-regular.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://site-assets.fontawesome.com/releases/v7.0.1/css/sharp-light.css"
+    />
+  </head>
+  <body>
+    <!-- header -->
+    <header class="shadow-sm py-4 bg-white">
+      <div class="container flex items-center justify-between">
+        <a href="index.html">
+          <img src="public/images/logo.svg" alt="" />
+        </a>
+
+        <!-- search bar -->
+        <div class="w-full flex max-w-xl relative">
+          <span class="absolute left-4 top-3 text-xl text-gray-400">
+            <i class="fa-solid fa-magnifying-glass"></i>
+          </span>
+          <input
+            class="border border-primary border-r-0 w-full py-3 pl-12 pr-3 rounded-l-md focus:outline-none"
+            type="text"
+            placeholder="search"
+          />
+          <button
+            class="bg-primary border border-primary px-8 text-white rounded-r-md hover:bg-transparent hover:text-primary transition"
+          >
+            search
+          </button>
+        </div>
+
+        <!-- icons -->
+        <div class="flex items-center space-x-4">
+          <a
+            href="Wishlist.html"
+            class="text-center text-gray-700 hover:text-primary transition relative"
+          >
+            <div class="text-2xl">
+              <i class="fa-regular fa-heart"></i>
+            </div>
+            <div class="text-xs leading-3">wishlist</div>
+            <span
+              class="absolute bg-primary rounded-full text-white flex items-center justify-center w-5 h-5 right-0 -top-1"
+              >8</span
+            >
+          </a>
+          <a
+            href="Checkout.html"
+            class="text-center text-gray-700 hover:text-primary transition relative"
+          >
+            <div class="text-2xl">
+              <i class="fa-solid fa-cart-shopping"></i>
+            </div>
+            <div class="text-xs leading-3">Cart</div>
+            <span
+              class="absolute bg-primary rounded-full text-white flex items-center justify-center w-5 h-5 -right-2 -top-1"
+              >7</span
+            >
+          </a>
+          <a href="account.html" class="text-center hover:text-primary transition relative">
+            <div class="text-2xl">
+              <i class="fa-regular fa-user"></i>
+            </div>
+            <div class="text-xs leading-3">Account</div>
+          </a>
+        </div>
+      </div>
+    </header>
+    <!-- header end -->
+
+    <!-- navbar -->
+    <nav class="bg-gray-800">
+      <div class="container flex capitalize">
+        <!-- all categories -->
+        <div
+          class="bg-primary text-white px-8 py-4 flex items-center cursor-pointer hover:bg-primary-dark transition relative group"
+        >
+          <span class="mr-2"><i class="fa-solid fa-bars"></i></span>
+          <span class="">All Categories</span>
+          <!-- dropdown -->
+          <div class="bg-white py-3 absolute w-full top-full left-0 shadow divide-y divide-gray-200  opacity-0 group-hover:opacity-100 invisible group-hover:visible transition">
+            <!-- single category -->
+            <a href="shop.html " class="flex items-center px-4 py-2 hover:bg-gray-100">
+              <img class="w-5 h-5" src="public/images/icons/bed.svg" alt="" />
+              <span class="capitalize ml-6 text-gray-700 text-sm">bedroom</span>
+            </a>
+            <!-- single category -->
+            <a href="shop.html" class="flex items-center px-4 py-2 hover:bg-gray-100">
+              <img class="w-5 h-5" src="public/images/icons/sofa.svg" alt="" />
+              <span class="capitalize ml-6 text-gray-700 text-sm">sofa</span>
+            </a>
+            <!-- single category -->
+            <a href="shop.html" class="flex items-center px-4 py-2 hover:bg-gray-100">
+              <img class="w-5 h-5" src="public/images/icons/office.svg" alt="" />
+              <span class="capitalize ml-6 text-gray-700 text-sm">office</span>
+            </a>
+            <!-- single category -->
+            <a href="shop.html" class="flex items-center px-4 py-2 hover:bg-gray-100">
+              <img class="w-5 h-5" src="public/images/icons/outdoor-cafe.svg" alt="" />
+              <span class="capitalize ml-6 text-gray-700 text-sm">outdoor </span>
+            </a>
+            <!-- single category -->
+            <a href="shop.html" class="flex items-center px-4 py-2 hover:bg-gray-100">
+              <img class="w-5 h-5" src="public/images/icons/bed-2.svg" alt="" />
+              <span class="capitalize ml-6 text-gray-700 text-sm">mattress</span>
+            </a>
+            <!-- single category -->
+            <a href="shop.html" class="flex items-center px-4 py-2 hover:bg-gray-100">
+              <img class="w-5 h-5" src="public/images/icons/restaurant.svg" alt="" />
+              <span class="capitalize ml-6 text-gray-700 text-sm">dining</span>
+            </a>
+            <!-- single category -->
+            <a href="shop.html" class="flex items-center px-4 py-2 hover:bg-gray-100">
+              <img class="w-5 h-5" src="public/images/icons/phone.svg" alt="" />
+              <span class="capitalize ml-6 text-gray-700 text-sm">phone</span>
+            </a>
+          </div>
+        </div>
+        <!-- all categories end -->
+        <!-- nav links -->
+        <div class="flex justify-between items-center grow pl-12">
+          <div class="flex items-center">
+            <a
+              href="index.html"
+              class="text-gray-300 hover:text-white px-4 py-4"
+              >Home</a
+            >
+            <a href="shop.html" class="text-gray-300 hover:text-white px-4 py-4"
+              >Shop</a
+            >
+            <a
+              href="about.html"
+              class="text-gray-300 hover:text-white px-4 py-4"
+              >About us</a
+            >
+            <a
+              href="contact.html"
+              class="text-gray-300 hover:text-white px-4 py-4"
+              >Contact us</a
+            >
+          </div>
+        </div>
+        <div class="space-x-6 flex">
+          <a href="login.html" class="text-gray-300 hover:text-white px-4 py-4"
+            >login</a
+          >
+          <a
+            href="register.html"
+            class="text-gray-300 hover:text-white px-4 py-4"
+            >register</a
+          >
+        </div>
+        <!-- nav links end -->
+      </div>
+    </nav>
+    <!-- navbar end -->
+
+    <!-- breadcumb -->
+    <div class="container flex items-center gap-3 py-4">
+      <a class="text-primary text-base" href="index.html">
+        <i class="fa-solid fa-home"></i>
+      </a>
+     
+      </a>
+      <span class="text-gray-400 text-sm">
+        <i class="fa-solid fa-chevron-right"></i>
+      </span>
+      <p class="text-gray-800 text-medium capitalize">My Account</p>
+    </div>
+    <!-- breadcumb end -->
+
+
+    <!-- Account wrapper -->
+     <div class="container grid grid-cols-12 gap-6 pt-4 pb-16  items-start ">
+        <!-- sidebara-->
+         <div class="col-span-3 ">
+            <!-- account info -->
+             <div class="px-4 py-3 shadow flex items-center gap-4 ">
+                <div class="shrink-0">
+                    <img class="w-14 h-14 object-cover rounded-full" src="public/images/itu lah.jpeg" alt="">
+                </div>
+                <div class="grow">
+                    <p class="text-gray-400">Hello</p>
+                    <h4 class="text-gray-800">Fardhan Ahmad</h4>
+                </div>
+             </div>
+            <!-- account info end -->
+             <!-- sidebar link -->
+              <div class="bg-white shadow mt-6 p-4 rounded divide-y divide-gray-200 ">
+                <!-- single link -->
+                 <div class="pl-8 py-3 space-y-1">
+                    <a href="" class="relative block font-semibold text-primary capitalize">
+                        <span class="absolute -left-8 top-0 text-base">
+                            <i class="fa-regular fa-address-card"></i>
+                        </span>
+                        manage account
+                    </a>
+                    <a href="" class="relative block text-primary transition">
+                        Profile info
+                    </a>
+                    <a href="" class="relative block text-gray-500 capitalize hover:text-primary transition">
+                        manage address
+                    </a>
+                    <a href="" class="relative block text-gray-500 capitalize hover:text-primary transition">
+                        change password
+                    </a>
+                 </div>
+                <!-- single link end -->
+
+                <!-- single link -->
+                 <div class="pl-8 py-3 space-y-1">
+                    <a href="" class="relative block font-semibold capitalize text-gray-800 hover:text-primary">
+                        <span class="absolute -left-8 top-0 text-base">
+                            <i class="fa-regular fa-bag-shopping"></i>
+                        </span>
+                        my order history
+                    </a>
+                    <a href="" class="relative block text-gray-500 capitalize hover:text-primary transition">
+                        my returns
+                    </a>
+                    <a href="" class="relative block text-gray-500 capitalize hover:text-primary transition">
+                        my cancellations
+                    </a>
+                    <a href="" class="relative block text-gray-500 capitalize hover:text-primary transition">
+                        my reviews
+                    </a>
+                 </div>
+                <!-- single link end -->
+                <!-- single link -->
+                 <div class="pl-8 py-3 space-y-1">
+                    <a href="" class="relative block font-semibold capitalize text-gray-800 hover:text-primary">
+                        <span class="absolute -left-8 top-0 text-base">
+                            <i class="fa-regular fa-credit-card"></i>
+                        </span>
+                        payment methods
+                    </a>
+                    <a href="" class="relative block text-gray-500 capitalize hover:text-primary transition">
+                        voucher
+                    </a>
+                  
+                 </div>
+                <!-- single link end -->
+                <!-- single link -->
+                 <div class="pl-8 py-3 space-y-1">
+                    <a href="Wishlist.html" class="relative block font-semibold capitalize text-gray-800 hover:text-primary">
+                        <span class="absolute -left-8 top-0 text-base">
+                            <i class="fa-regular fa-heart"></i>
+                        </span>
+                        my busins
+                    </a>
+                 </div>
+                <!-- single link end -->
+                <!-- single link -->
+                 <div class="pl-8 py-3 space-y-1">
+                    <a href="" class="relative block font-semibold capitalize text-gray-800 hover:text-primary">
+                        <span class="absolute -left-8 top-0 text-base">
+                            <i class="fa-solid fa-arrow-right-from-bracket"></i>
+                        </span>
+                        logout
+                    </a>
+                 </div>
+                <!-- single link end -->
+              </div>
+             <!-- sidebar link end -->
+
+         </div>
+        <!-- sidbara end -->
+         <!--profile info  -->
+         <div class="col-span-9 px-6 pt-5 pb-7 shadow rounded ">
+        
+            <h4 class="text-xl uppercase font-medium text-gray-800 ">profile information</h4>
+            <div class="space-y-4  ">
+                <!-- form row -->
+                 <div class="grid grid-cols-2 capitalize gap-4 mt-2  ">
+                    <!-- single input -->
+                     <div>
+                        <label class="text-gray-600 block mb-3" for="">First name</label>
+                        <input class="input-box" type="text" placeholder="Enter First Name" value="Fardhan">
+                     </div>
+                     <!-- single input -->
+                    <!-- single input -->
+                     <div>
+                        <label class="text-gray-600 block mb-3" for="">Last name</label>
+                        <input class="input-box" type="text" placeholder="Enter Last Name" value="Ahmad">
+                     </div>
+                     <!-- single input -->
+                    <!-- single input -->
+                     <div>
+                        <label class="text-gray-600 block mb-3" for="">Birthday</label>
+                        <input class="input-box" type="date" placeholder="" value="2009-02-13">
+                     </div>
+                     <!-- single input -->
+                    <!-- single input -->
+                     <div>
+                        <label class="text-gray-600 block mb-3" for="">Gender</label>
+                        <select class="input-box" name="" id="">
+                        <option  value="">Male</option>
+                        <option  value="">Female</option>
+                        <option value="">selected</option>
+                        </select>
+                     </div>
+                     <!-- single input -->
+                     <!-- single input -->
+                     <div>
+                        <label class="text-gray-600 block mb-3" for="">Email Address</label>
+                        <input class="input-box" type="email" placeholder="Enter Email Address" value="fardhanahmad@gmail.com">
+                     </div>
+                     <!-- single input -->
+                     <!-- single input -->
+                     <div>
+                        <label class="text-gray-600 block mb-3" for="">Phone Number</label>
+                        <input class="input-box" type="text" placeholder="Enter Phone Number" value="08123456789">
+                     </div>
+                     <!-- single input -->
+
+                 </div>
+                <!-- form row end -->
+                 <button class="bg-primary text-white rounded-md px-4 py-3 cursor-pointer hover:bg-transparent hover:text-primary border
+                 transition hover:border-primary uppercase">save changes</button>
+
+            </div>
+        
+
+         </div>
+         <!--profile info end -->
+     </div>
+    <!-- Account wrapper end -->
+
+    
+
+
+
+
+
+   
+
+
+
+
+
+    <!-- footer -->
+    <footer class="pt-16 pb-12 bg-white border-t border-gray-200">
+      <div class="container grid grid-cols-3 gap-8">
+        <!-- footer content -->
+        <div class="col-span-1 space-y-6">
+          <img class="w-30" src="public/images/logo.svg" alt="" />
+          <p class="text-gray-500">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Quo,
+            sapiente!
+          </p>
+          <div class="flex space-x-6">
+            <a class="text-gray-500" href="">
+              <i class="fa-brands fa-facebook"></i>
+            </a>
+            <a class="text-gray-500" href="">
+              <i class="fa-brands fa-instagram"></i>
+            </a>
+            <a class="text-gray-500" href="">
+              <i class="fa-brands fa-twitter"></i>
+            </a>
+            <a class="text-gray-500" href="">
+              <i class="fa-brands fa-linkedin"></i>
+            </a>
+          </div>
+        </div>
+        <!-- footer content end -->
+        <!-- footer links -->
+        <div class="col-span-2 grid grid-cols-2">
+          <div class="grid grid-cols-2 gap-8">
+            <div>
+              <h3
+                class="text-sm font-semibold uppercase text-gray-400 tracking-wider"
+              >
+                solutions
+              </h3>
+              <div class="mt-4 space-y-4">
+                <a
+                  class="text-base text-gray-500 hover:text-gray-900 block"
+                  href=""
+                  >Marketing</a
+                >
+                <a
+                  class="text-base text-gray-500 hover:text-gray-900 block"
+                  href=""
+                  >Analytics</a
+                >
+                <a
+                  class="text-base text-gray-500 hover:text-gray-900 block"
+                  href=""
+                  >Commerce</a
+                >
+                <a
+                  class="text-base text-gray-500 hover:text-gray-900 block"
+                  href=""
+                  >Insights</a
+                >
+              </div>
+            </div>
+            <div>
+              <h3
+                class="text-sm font-semibold uppercase text-gray-400 tracking-wider"
+              >
+                Support
+              </h3>
+              <div class="mt-4 space-y-4">
+                <a
+                  class="text-base text-gray-500 hover:text-gray-900 block"
+                  href=""
+                  >Documentation</a
+                >
+                <a
+                  class="text-base text-gray-500 hover:text-gray-900 block"
+                  href=""
+                  >Guides</a
+                >
+                <a
+                  class="text-base text-gray-500 hover:text-gray-900 block"
+                  href=""
+                  >Pricing</a
+                >
+                <a
+                  class="text-base text-gray-500 hover:text-gray-900 block"
+                  href=""
+                  >API Status</a
+                >
+              </div>
+            </div>
+          </div>
+          <div class="grid grid-cols-2 gap-8">
+            <div>
+              <h3
+                class="text-sm font-semibold uppercase text-gray-400 tracking-wider"
+              >
+                Company
+              </h3>
+              <div class="mt-4 space-y-4">
+                <a
+                  class="text-base text-gray-500 hover:text-gray-900 block"
+                  href=""
+                  >About</a
+                >
+                <a
+                  class="text-base text-gray-500 hover:text-gray-900 block"
+                  href=""
+                  >Blog</a
+                >
+                <a
+                  class="text-base text-gray-500 hover:text-gray-900 block"
+                  href=""
+                  >Jobs</a
+                >
+                <a
+                  class="text-base text-gray-500 hover:text-gray-900 block"
+                  href=""
+                  >Press</a
+                >
+              </div>
+            </div>
+            <div>
+              <h3
+                class="text-sm font-semibold uppercase text-gray-400 tracking-wider"
+              >
+                Legal
+              </h3>
+              <div class="mt-4 space-y-4">
+                <a
+                  class="text-base text-gray-500 hover:text-gray-900 block"
+                  href=""
+                  >Claim</a
+                >
+                <a
+                  class="text-base text-gray-500 hover:text-gray-900 block"
+                  href=""
+                  >Privacy
+                </a>
+                <a
+                  class="text-base text-gray-500 hover:text-gray-900 block"
+                  href=""
+                  >Policy</a
+                >
+                <a
+                  class="text-base text-gray-500 hover:text-gray-900 block"
+                  href=""
+                  >Terms</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- footer links end -->
+      <!-- copyright -->
+      <div class="bg-gray-800 mt-16">
+        <div class="container flex justify-between items-center py-6">
+          <p class="text-white">&copy; 2026 IDN Cart. All rights reserved.</p>
+          <img class="h-5" src="public/images/methods.png" alt="" />
+        </div>
+      </div>
+    </footer>
+    <!-- footer end -->
+  </body>
+</html>
